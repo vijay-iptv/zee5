@@ -145,3 +145,5 @@ if (preg_match('/hdntl=([^\s"]+)/', $m3u8Content, $h)) {
 }
 
 exit("hdntl token not found.");
+
+?>
